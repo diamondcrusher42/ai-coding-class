@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Coding Class — Claude Code Bootcamp</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.6; }
+  header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); padding: 4rem 2rem; text-align: center; border-bottom: 1px solid #30363d; }
+  header h1 { font-size: 3rem; font-weight: 700; background: linear-gradient(90deg, #58a6ff, #a371f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; }
+  header p { font-size: 1.2rem; color: #8b949e; max-width: 600px; margin: 0 auto 2rem; }
+  .badge { display: inline-block; background: #238636; color: #fff; padding: 0.3rem 1rem; border-radius: 2rem; font-size: 0.85rem; font-weight: 600; }
+  nav { background: #161b22; border-bottom: 1px solid #30363d; padding: 1rem 2rem; display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
+  nav a { color: #58a6ff; text-decoration: none; font-weight: 500; transition: color 0.2s; }
+  nav a:hover { color: #a371f7; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 3rem 2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 1.5rem; transition: border-color 0.2s, transform 0.2s; }
+  .card:hover { border-color: #58a6ff; transform: translateY(-2px); }
+  .card .icon { font-size: 2rem; margin-bottom: 0.75rem; }
+  .card h3 { color: #58a6ff; margin-bottom: 0.5rem; font-size: 1.1rem; }
+  .card p { color: #8b949e; font-size: 0.9rem; }
+  .card .tag { display: inline-block; background: #21262d; color: #8b949e; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; margin-top: 0.75rem; margin-right: 0.3rem; }
+  h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: #e6edf3; }
+  h2 span { color: #58a6ff; }
+  .section { margin-bottom: 4rem; }
+  .command { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 0.75rem 1.25rem; font-family: 'Courier New', monospace; font-size: 0.9rem; color: #7ee787; margin: 0.5rem 0; display: flex; align-items: center; gap: 0.75rem; }
+  .command::before { content: '$'; color: #8b949e; }
+  .cta { background: linear-gradient(135deg, #1a1a2e, #0f3460); border: 1px solid #58a6ff; border-radius: 12px; padding: 2.5rem; text-align: center; margin: 2rem 0; }
+  .cta h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .cta p { color: #8b949e; margin-bottom: 1.5rem; }
+  .btn { display: inline-block; background: #238636; color: #fff; padding: 0.75rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
+  .btn:hover { background: #2ea043; }
+  .btn-outline { background: transparent; border: 1px solid #58a6ff; color: #58a6ff; margin-left: 1rem; }
+  .btn-outline:hover { background: #58a6ff; color: #0d1117; }
+  footer { background: #161b22; border-top: 1px solid #30363d; padding: 2rem; text-align: center; color: #8b949e; font-size: 0.85rem; }
+  .progress-bar { background: #21262d; border-radius: 4px; height: 6px; margin-top: 0.75rem; }
+  .progress-bar .fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, #58a6ff, #a371f7); }
+  @media (max-width: 600px) { header h1 { font-size: 2rem; } nav { gap: 1rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>AI Coding Class</h1>
+  <p>Master Claude Code — the AI coding assistant that lives in your terminal and understands your codebase.</p>
+  <span class="badge">2026 Cohort · Now Enrolling</span>
+</header>
+
+<nav>
+  <a href="#modules">Modules</a>
+  <a href="#tools">Tools</a>
+  <a href="#setup">Setup</a>
+  <a href="#projects">Projects</a>
+  <a href="#enroll">Enroll</a>
+</nav>
+
+<div class="container">
+
+  <div class="section" id="modules">
+    <h2>Course <span>Modules</span></h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Module 1 — Getting Started</h3>
+        <p>Install Claude Code, understand the terminal interface, first codebase exploration, and your first AI-assisted feature.</p>
+        <span class="tag">Install</span><span class="tag">CLI</span><span class="tag">Basics</span>
+        <div class="progress-bar"><div class="fill" style="width:100%"></div></div>
+      </div>
+      <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>Module 2 — Slash Commands & Skills</h3>
+        <p>Master /commit, /review, /memory, /compact and build your own custom skills for repeated workflows.</p>
+        <span class="tag">Skills</span><span class="tag">Commands</span><span class="tag">Automation</span>
+        <div class="progress-bar"><div class="fill" style="width:85%"></div></div>
+      </div>
+      <div class="card">
+        <div class="icon">🔌</div>
+        <h3>Module 3 — MCP Servers</h3>
+        <p>Connect external tools: databases, APIs, Notion, GitHub, Telegram. Build your own MCP server from scratch.</p>
+        <span class="tag">MCP</span><span class="tag">Integrations</span><span class="tag">APIs</span>
+        <div class="progress-bar"><div class="fill" style="width:70%"></div></div>
+      </div>
+      <div class="card">
+        <div class="icon">🤖</div>
+        <h3>Module 4 — Subagents & Agent Teams</h3>
+        <p>Spawn parallel subagents, coordinate multi-agent workflows, build systems where agents share knowledge.</p>
+        <span class="tag">Agents</span><span class="tag">Parallel</span><span class="tag">Orchestration</span>
+        <div class="progress-bar"><div class="fill" style="width:55%"></div></div>
+      </div>
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>Module 5 — Security & Permissions</h3>
+        <p>Sandboxing, permission modes, hooks, managing sensitive data, and running Claude safely in production.</p>
+        <span class="tag">Security</span><span class="tag">Sandbox</span><span class="tag">Permissions</span>
+        <div class="progress-bar"><div class="fill" style="width:40%"></div></div>
+      </div>
+      <div class="card">
+        <div class="icon">📊</div>
+        <h3>Module 6 — Automation & Cron</h3>
+        <p>Scheduled agents, Telegram bots, watchdog scripts, daily digests, monitoring and alerting systems.</p>
+        <span class="tag">Cron</span><span class="tag">Bots</span><span class="tag">Monitoring</span>
+        <div class="progress-bar"><div class="fill" style="width:25%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="tools">
+    <h2>What You'll <span>Build</span></h2>
+    <div class="grid">
+      <div class="card"><div class="icon">💬</div><h3>Telegram AI Assistant</h3><p>Personal Claude Code assistant accessible anywhere via Telegram with memory, logs, and scheduled tasks.</p></div>
+      <div class="card"><div class="icon">📋</div><h3>Notion Task Digest</h3><p>Morning briefing bot that checks your Notion tasks, surfaces overdue items, and plans your day.</p></div>
+      <div class="card"><div class="icon">🗓️</div><h3>Calendar Prep Agent</h3><p>Evening reminder of tomorrow's meetings with AI-generated prep notes based on context.</p></div>
+      <div class="card"><div class="icon">🧠</div><h3>Specialist AI Panel</h3><p>13 specialist skills: accountant, lawyer, copywriter, security auditor, marketing strategist, and more.</p></div>
+      <div class="card"><div class="icon">🌐</div><h3>Web Scraper Agent</h3><p>Browser-controlled agent that reads any website, bypasses JS rendering, and extracts structured data.</p></div>
+      <div class="card"><div class="icon">📰</div><h3>News Watcher</h3><p>Weekly digest of industry news relevant to your business, auto-posted to Telegram every Monday.</p></div>
+    </div>
+  </div>
+
+  <div class="section" id="setup">
+    <h2>Quick <span>Setup</span></h2>
+    <p style="color:#8b949e; margin-bottom:1.5rem;">Get Claude Code running in under 5 minutes:</p>
+    <div class="command">curl -fsSL https://claude.ai/install.sh | bash</div>
+    <div class="command">claude</div>
+    <div class="command">claude --help</div>
+    <p style="color:#8b949e; margin-top:1rem; font-size:0.9rem;">Then type <code style="background:#21262d;padding:2px 6px;border-radius:4px;color:#7ee787">/help</code> inside Claude Code to explore all commands.</p>
+  </div>
+
+  <div class="section" id="projects">
+    <h2>Final <span>Projects</span></h2>
+    <div class="grid">
+      <div class="card"><div class="icon">🏆</div><h3>Beginner</h3><p>Build a personal productivity assistant with Telegram integration, task tracking, and daily summaries.</p><span class="tag">Week 2</span></div>
+      <div class="card"><div class="icon">🥇</div><h3>Intermediate</h3><p>Create a multi-agent research system that monitors competitors, summarizes news, and reports weekly.</p><span class="tag">Week 4</span></div>
+      <div class="card"><div class="icon">🎯</div><h3>Advanced</h3><p>Deploy a full agent team with specialist roles, shared memory, cron scheduling, and security monitoring.</p><span class="tag">Week 6</span></div>
+    </div>
+  </div>
+
+  <div class="cta" id="enroll">
+    <h3>Ready to build with AI?</h3>
+    <p>Join the 2026 cohort. Hands-on, project-based, practical AI coding.</p>
+    <a href="mailto:hello@example.com" class="btn">Enroll Now</a>
+    <a href="https://github.com" class="btn btn-outline">View on GitHub</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>AI Coding Class · Built with Claude Code · 2026</p>
+</footer>
+
+</body>
+</html>
